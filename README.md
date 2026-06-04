@@ -119,14 +119,14 @@ The backend image is available on Docker Hub:
 
 ```bash
 # Pull the pre-built image
-docker pull 22430ig/task-manager-backend:latest
+docker pull ivangen/task-manager-backend:latest
 ```
 
 To build and push it yourself:
 
 ```bash
-docker build -t 22430ig/task-manager-backend:latest ./backend
-docker push 22430ig/task-manager-backend:latest
+docker build -t ivangen/task-manager-backend:latest ./backend
+docker push ivangen/task-manager-backend:latest
 ```
 
 ---
